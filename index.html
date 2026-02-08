@@ -3,137 +3,140 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Masterblind 3D | Startup MVP</title>
+    <title>Startup MVP | Masterblind 3D</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="starfield"></div>
     <div class="grain"></div>
+
     <header class="site-header">
-      <div class="logo">Masterblind<span>3D</span></div>
+      <div class="logo">Startup MVP</div>
       <nav>
-        <a href="#vision">Vision</a>
-        <a href="#platform">Platform</a>
-        <a href="#showcase">Showcase</a>
-        <a href="#contact">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#idea">Idea Analysis</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#pitch">Pitch Deck</a>
+        <a href="#brand">Brand Creation</a>
       </nav>
-      <button class="cta">Book a Demo</button>
     </header>
 
-    <main>
-      <section class="hero" id="vision">
-        <div class="hero-text">
-          <p class="eyebrow">MVP WEBSITE</p>
-          <h1>Build irresistible, masterblind 3D experiences for fearless startups.</h1>
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>
+            Turn <span>Raw Startup Ideas</span>
+            <br />Into Execution Plans
+          </h1>
           <p>
-            Masterblind 3D turns your idea into a dimensional brand space—designed for
-            product launches, immersive storytelling, and unforgettable conversions.
+            Analyze → Plan → Pitch → Brand — Powered by AI + Automation
           </p>
           <div class="hero-actions">
-            <button class="cta">Start your 3D story</button>
-            <button class="ghost">View prototype</button>
-          </div>
-          <div class="metrics">
-            <div>
-              <h3>4.9x</h3>
-              <span>Higher engagement</span>
-            </div>
-            <div>
-              <h3>72%</h3>
-              <span>Conversion lift</span>
-            </div>
-            <div>
-              <h3>12 days</h3>
-              <span>MVP turnaround</span>
-            </div>
+            <button class="cta">Start Idea Analysis</button>
+            <button class="ghost">View Demo</button>
           </div>
         </div>
+
         <div class="hero-visual">
-          <div class="orbit">
-            <div class="ring"></div>
-            <div class="ring"></div>
-            <div class="ring"></div>
+          <div class="node idea">
+            <span class="icon">💡</span>
+            <span>Idea Analysis</span>
           </div>
-          <div class="card">
-            <div class="card-face">
-              <p>Immersive</p>
-              <h2>Product worlds</h2>
-              <span>In-browser 3D storytelling</span>
+          <div class="node roadmap">
+            <span class="icon">🧭</span>
+            <span>Roadmap</span>
+          </div>
+          <div class="node pitch">
+            <span class="icon">📣</span>
+            <span>Pitch Deck</span>
+          </div>
+          <div class="node brand">
+            <span class="icon">🎨</span>
+            <span>Brand Creation</span>
+          </div>
+          <div class="node message">
+            <span class="icon">💬</span>
+          </div>
+
+          <div class="bot">
+            <div class="bot-head">
+              <span class="eye"></span>
+              <span class="eye"></span>
+              <span class="smile"></span>
             </div>
-            <div class="card-face glow"></div>
+            <div class="bot-body">
+              <span class="panel"></span>
+            </div>
+            <div class="bot-arm left"></div>
+            <div class="bot-arm right"></div>
           </div>
-          <div class="floating-tag">Launch-ready</div>
-          <div class="floating-tag alt">Realtime 3D</div>
+
+          <svg class="connections" viewBox="0 0 520 360" aria-hidden="true">
+            <path d="M90 90 C180 80 200 80 260 110" />
+            <path d="M90 210 C170 210 200 190 260 170" />
+            <path d="M90 320 C180 310 200 270 260 230" />
+            <path d="M430 70 C380 90 350 110 310 140" />
+            <path d="M430 260 C380 240 350 220 310 200" />
+          </svg>
         </div>
       </section>
 
-      <section class="features" id="platform">
+      <section class="offer" id="idea">
         <div class="section-title">
-          <h2>Masterblind 3D platform</h2>
-          <p>Designed to get you from idea to immersive MVP without the production overhead.</p>
+          <h2>What We Offer</h2>
+          <p>
+            Validate ideas, build actionable plans, craft investor-ready pitch decks, and develop
+            strong brand identities to transform your startup.
+          </p>
         </div>
-        <div class="feature-grid">
+
+        <div class="offer-grid">
           <article>
-            <h3>Scene design</h3>
-            <p>Craft cinematic scenes with layered lighting, depth, and spatial sound cues.</p>
+            <h3><span>💡</span> Idea Analysis</h3>
+            <ul>
+              <li>Market validation</li>
+              <li>Problem clarity check</li>
+              <li>Risk & opportunity scan</li>
+              <li>Target user mapping</li>
+            </ul>
           </article>
-          <article>
-            <h3>Motion system</h3>
-            <p>Micro-interactions that respond to scroll, hover, and device motion.</p>
+          <article id="roadmap">
+            <h3><span>🧭</span> Roadmap Builder</h3>
+            <ul>
+              <li>Step-by-step milestones</li>
+              <li>MVP scope planning</li>
+              <li>Timeline generation</li>
+              <li>Resource estimation</li>
+            </ul>
           </article>
-          <article>
-            <h3>Launch analytics</h3>
-            <p>Track every meaningful moment with conversion-first dashboards.</p>
+          <article id="pitch">
+            <h3><span>📣</span> Pitch Deck Creator</h3>
+            <ul>
+              <li>Investor story flow</li>
+              <li>Slide-by-slide content</li>
+              <li>Metrics suggestions</li>
+              <li>Fundraising narrative</li>
+            </ul>
           </article>
-          <article>
-            <h3>Brand kit</h3>
-            <p>Define your signature textures, neon palettes, and 3D typography.</p>
+          <article id="brand">
+            <h3><span>🎨</span> Brand Creator</h3>
+            <ul>
+              <li>Creative logo & name</li>
+              <li>Custom color palette</li>
+              <li>Messaging strategy</li>
+              <li>Visual identity</li>
+            </ul>
           </article>
         </div>
       </section>
 
-      <section class="showcase" id="showcase">
-        <div class="section-title">
-          <h2>Spatial MVP showcase</h2>
-          <p>Bring your pitch to life with a sensory-first preview of your product.</p>
+      <section class="how">
+        <h2>How It Works</h2>
+        <div class="how-panel">
+          <p>Validate ideas, build actionable plans, craft investor-ready pitch decks.</p>
+          <button class="cta">Start Idea Analysis</button>
         </div>
-        <div class="showcase-grid">
-          <div class="showcase-card">
-            <h3>Holo-commerce</h3>
-            <p>Let customers explore every angle of your product with interactive lighting.</p>
-          </div>
-          <div class="showcase-card">
-            <h3>Immersive pitch</h3>
-            <p>Turn your deck into a guided 3D story that investors can feel.</p>
-          </div>
-          <div class="showcase-card">
-            <h3>Vision portal</h3>
-            <p>Lead audiences through the future of your brand with spatial narratives.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact" id="contact">
-        <div class="section-title">
-          <h2>Ready for your masterblind launch?</h2>
-          <p>Tell us your vision and we will craft the 3D MVP in days.</p>
-        </div>
-        <form>
-          <input type="text" placeholder="Name" required />
-          <input type="email" placeholder="Email" required />
-          <input type="text" placeholder="Startup" />
-          <textarea placeholder="Describe your idea" rows="4"></textarea>
-          <button class="cta" type="submit">Request early access</button>
-        </form>
       </section>
     </main>
-
-    <footer>
-      <span>© 2025 Masterblind 3D. Crafted for visionary founders.</span>
-      <div>
-        <a href="#">Privacy</a>
-        <a href="#">Terms</a>
-        <a href="#">LinkedIn</a>
-      </div>
-    </footer>
   </body>
 </html>
